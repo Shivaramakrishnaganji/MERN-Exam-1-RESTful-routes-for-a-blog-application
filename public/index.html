@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog App</title>
+    <style>
+  
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Blog Manager</h1>
+    <div>
+        <input type="hidden" id="postId">
+        <input type="text" id="title" placeholder="Enter post title" required>
+        <textarea id="content" placeholder="Enter post content" rows="4" required></textarea>
+        <button onclick="savePost()" id="saveBtn">Create Post</button>
+    </div>
+
+    <h2>All Posts</h2>
+    <div id="postsList">
+        <!-- The posts will appear here -->
+    </div>
+</div>
+
+<script src="./javascripts/index.js"></script>
+
+</body>
+</html>

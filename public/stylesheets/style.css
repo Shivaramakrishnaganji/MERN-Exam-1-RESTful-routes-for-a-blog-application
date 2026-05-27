@@ -1,0 +1,63 @@
+      body {
+         font-family: Arial,sans-serif;
+         background-color: #f4f4f9; 
+         padding: 20px; 
+        }
+
+
+      .container { 
+      max-width: 600px;
+      margin: auto; 
+      background: white; 
+      padding: 20px; 
+      border-radius: 8px; 
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1); 
+    }
+
+
+   h1, h2 { 
+    
+    text-align: center; 
+  }
+  
+  input, textarea, button { 
+  
+    width: 100%
+    ; margin-bottom: 10px; 
+    padding: 10px; 
+    box-sizing: border-box; 
+  }
+        button { 
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 5px; 
+  }
+
+        button:hover {       
+    background-color: #0056b3; 
+  }
+    .post { 
+      border: 1px solid #ddd; 
+      padding: 10px; 
+      margin-bottom: 10px; 
+      border-radius: 5px; 
+    
+    }
+        .post h3 { 
+      margin-top: 0; 
+    }
+        .delete-btn { 
+  background-color: #dc3545; 
+  width: auto; padding: 5px 10px; 
+  float: right; margin-left: 5px; 
+}
+    .edit-btn { 
+      
+      background-color: #ffc107; 
+      color: black; 
+      width: auto;
+       padding: 5px 10px; 
+       float: right; 
+      }
